@@ -1,6 +1,6 @@
 # Release Notes Generator from Commits (AI-43)
 
-**Live app:** <paste your Streamlit link>
+**Live app:** <https://release-notes-generator-u7xv6rkwa6wfbstvkgngxk.streamlit.app/>
 
 ## Problem and dataset
 Turns a commit history CSV into user release notes and a technical changelog.

@@ -1,2 +1,0 @@
-Classify each commit as Feature, Fix, Improvement, Docs or Chore.
-Reply with JSON only: {"items":[{"commit_hash":"...","category":"..."}]}
